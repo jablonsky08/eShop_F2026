@@ -91,8 +91,16 @@
                     <span class="filter-badge">@TotalQuantity</span>
                 </div>
                 <div class="cart-summary-total">
-                    <div>Total</div>
+                    <div>Subtotal</div>
                     <div>$@TotalPrice?.ToPriceDisplay()</div>
+                </div>
+                <div class="cart-summary-total">
+                    <div>Sales tax (6.5%)</div>
+                    <div>$@TotalSalesTax.ToPriceDisplay()</div>
+                </div>
+                <div class="cart-summary-total">
+                    <div>Grand total</div>
+                    <div>$@TotalWithSalesTax.ToPriceDisplay()</div>
                 </div>
                 <a href="checkout" class="button button-primary">Check out</a>
                 <a href="" class="cart-summary-link">
@@ -119,8 +127,13 @@
     {
         basketItems = await Basket.GetBasketItemsAsync();
     }
+    private decimal SalesTax = 0.065m;
 
     private decimal? TotalPrice => basketItems?.Sum(i => i.Quantity * i.UnitPrice);
+
+    private decimal TotalSalesTax => (TotalPrice ?? 0) * SalesTax;
+    private decimal TotalWithSalesTax => (TotalPrice ?? 0) * (1 + SalesTax);
+
     private decimal? TotalQuantity => basketItems?.Sum(i => i.Quantity);
 
     // While an update post is in process, we want to show the pending quantity, not the one
