@@ -15,6 +15,8 @@ public class CatalogItem
 
     public decimal Price { get; set; }
 
+    public string Gender { get; set; } = "Unisex";
+
     public string? PictureFileName { get; set; }
 
     public int CatalogTypeId { get; set; }
@@ -45,7 +47,6 @@ public class CatalogItem
     public bool OnReorder { get; set; }
 
     public CatalogItem(string name) { Name = name; }
-
 
     /// <summary>
     /// Decrements the quantity of a particular item in inventory and ensures the restockThreshold hasn't

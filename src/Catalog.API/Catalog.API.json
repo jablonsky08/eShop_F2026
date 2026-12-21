@@ -1097,6 +1097,9 @@
             ],
             "format": "double"
           },
+          "gender": {
+            "type": "string"
+          },
           "pictureFileName": {
             "type": [
               "null",
