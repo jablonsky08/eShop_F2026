@@ -25,6 +25,10 @@ public record OrderDraftDTO
     public IEnumerable<OrderItemDTO> OrderItems { get; init; }
     public decimal Total { get; init; }
 
+    //match what was done with Total
+    public decimal SalesTax { get; init; }
+    public decimal GrandTotal { get; init; }
+
     public static OrderDraftDTO FromOrder(Order order)
     {
         return new OrderDraftDTO()
@@ -38,7 +42,11 @@ public record OrderDraftDTO
                 Units = oi.Units,
                 ProductName = oi.ProductName
             }),
-            Total = order.GetTotal()
+            
+            Total = order.GetTotal(),
+            //added the extra fields
+            SalesTax = order.GetSalesTax(),
+            GrandTotal = order.GetGrandTotal()
         };
     }
 }

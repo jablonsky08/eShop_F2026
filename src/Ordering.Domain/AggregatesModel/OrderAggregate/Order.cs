@@ -183,4 +183,13 @@ public class Order
     }
 
     public decimal GetTotal() => _orderItems.Sum(o => o.Units * o.UnitPrice);
+
+    //For modifying the sales tax rate, currently at 6.5%
+    private const decimal SalesTaxRate = 0.065m;
+    
+    //Calculates the sales tax
+    public decimal GetSalesTax() => (GetTotal() * SalesTaxRate);
+
+    //Calculate the grand total
+    public decimal GetGrandTotal() => (GetTotal() + GetSalesTax());
 }

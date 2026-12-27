@@ -105,6 +105,33 @@ public class OrderAggregateTest
         Assert.AreEqual(20.0m, order.GetTotal());
     }
 
+    //Test for sales tax calculation when adding the same item twice
+
+    [TestMethod]
+    public void add_two_times_on_the_same_item_then_the_sales_tax_should_be_6_5_percent_of_the_total()
+    {
+        var address = new AddressBuilder().Build();
+        var order = new OrderBuilder(address)
+            .AddOne(1, "cup", 10.0m, 0, string.Empty)
+            .AddOne(1, "cup", 10.0m, 0, string.Empty)
+            .Build();
+
+        Assert.AreEqual(1.30m, order.GetSalesTax());
+    }
+
+    //Test for grand total calculation when adding the same item twice
+    [TestMethod]
+    public void add_two_lines_grand_total_includes_sales_tax()
+    {
+        var address = new AddressBuilder().Build();
+        var order = new OrderBuilder(address)
+            .AddOne(1, "cup", 10.0m, 0, string.Empty)
+            .AddOne(1, "cup", 10.0m, 0, string.Empty)
+            .Build();
+
+        Assert.AreEqual(21.30m, order.GetGrandTotal());
+    }
+
     [TestMethod]
     public void Add_new_Order_raises_new_event()
     {

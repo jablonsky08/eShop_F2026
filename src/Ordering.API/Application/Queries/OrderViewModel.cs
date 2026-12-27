@@ -21,6 +21,10 @@ public record Order
     public string Country { get; init; }
     public List<Orderitem> OrderItems { get; set; }
     public decimal Total { get; set; }
+
+    //Sales tax and grand total for the order
+    public decimal SalesTax { get; set; }
+    public decimal GrandTotal { get; set; }
 }
 
 public record OrderSummary

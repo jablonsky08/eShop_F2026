@@ -111,7 +111,6 @@ public static class CatalogApi
             .WithName("CreateItem")
             .WithSummary("Create a catalog item")
             .WithDescription("Create a new item in the catalog");
-            //.WithGender("Determine the gender of the item based on its name and description");
         api.MapDelete("/items/{id:int}", DeleteItemById)
             .WithName("DeleteItem")
             .WithSummary("Delete catalog item")
@@ -425,7 +424,7 @@ public static class CatalogApi
             Description = product.Description,
             PictureFileName = product.PictureFileName,
             Price = product.Price,
-            Gender = product.Gender,
+            Gender = product.Gender,                    //attach gender attribute to catalog item
             AvailableStock = product.AvailableStock,
             RestockThreshold = product.RestockThreshold,
             MaxStockThreshold = product.MaxStockThreshold

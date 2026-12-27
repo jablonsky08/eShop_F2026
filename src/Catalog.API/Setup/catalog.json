@@ -6,7 +6,7 @@
     "Name": "Wanderer Black Hiking Boots",
     "Description": "Daybird's Wanderer Hiking Boots in sleek black are perfect for all your outdoor adventures. These boots are made with a waterproof leather upper and a durable rubber sole for superior traction. With their cushioned insole and padded collar, these boots will keep you comfortable all day long.",
     "Price": 109.99,
-    "Gender": "Unisex"
+    "Gender": "Male"
   },
   {
     "Id": 2,
@@ -24,7 +24,7 @@
     "Name": "Alpine Fusion Goggles",
     "Description": "Enhance your skiing experience with the Alpine Fusion Goggles from WildRunner. These goggles offer full UV protection and anti-fog lenses to keep your vision clear on the slopes. With their stylish silver frame and orange lenses, you'll stand out from the crowd. Adjustable straps ensure a secure fit, while the soft foam padding provides comfort all day long.",
     "Price": 79.99,
-    "Gender": "Unisex"
+    "Gender": "Female"
   },
   {
     "Id": 4,
@@ -60,7 +60,7 @@
     "Name": "Explorer 45L Backpack",
     "Description": "The Explorer 45L Backpack by Solstix is perfect for your next outdoor expedition. Made with waterproof and tear-resistant materials, this backpack can withstand even the harshest weather conditions. With its spacious main compartment and multiple pockets, you can easily organize your gear. The green and black color scheme adds a rugged and adventurous edge.",
     "Price": 149.99,
-    "Gender": "Unisex"
+    "Gender": "Male"
   },
   {
     "Id": 8,
@@ -69,7 +69,7 @@
     "Name": "Frostbite Insulated Jacket",
     "Description": "Stay warm and stylish with the Frostbite Insulated Jacket by Grolltex. Featuring a water-resistant outer shell and lightweight insulation, this jacket is perfect for cold weather adventures. The black and gray color combination and Grolltex logo add a touch of sophistication. With its adjustable hood and multiple pockets, this jacket offers both style and functionality.",
     "Price": 179.99,
-    "Gender": "Unisex"
+    "Gender": "Female"
   },
   {
     "Id": 9,
@@ -87,7 +87,7 @@
     "Name": "Trailblazer Bike Helmet",
     "Description": "Stay safe on your cycling adventures with the Trailblazer Bike Helmet by Green Equipment. This lightweight and durable helmet features an adjustable fit system and ventilation for added comfort. With its vibrant green color and sleek design, you'll stand out on the road. The Trailblazer Bike Helmet is perfect for all types of cycling, from mountain biking to road cycling.",
     "Price": 59.99,
-    "Gender": "Unisex"
+    "Gender": "Male"
   },
   {
     "Id": 11,
@@ -96,7 +96,7 @@
     "Name": "Vertical Journey Climbing Shoes",
     "Description": "The Vertical Journey Climbing Shoes from WildRunner in sleek black are the perfect companion for any climbing enthusiast. With an aggressive down-turned toe, sticky rubber outsole, and reinforced heel cup for added support, these shoes offer ultimate performance on even the most challenging routes.",
     "Price": 129.99,
-    "Gender": "Unisex"
+    "Gender": "Female"
   },
   {
     "Id": 12,
@@ -132,7 +132,7 @@
     "Name": "Summit Pro Insulated Jacket",
     "Description": "The Summit Pro Insulated Jacket by Raptor Elite is designed to keep you warm and dry in extreme conditions. With its waterproof and breathable construction, heat-sealed seams, and insulation made from recycled materials, this jacket is both eco-friendly and high-performance. Available in vibrant red, it also features a removable hood and plenty of storage pockets.",
     "Price": 249.99,
-    "Gender": "Unisex"
+    "Gender": "Male"
   },
   {
     "Id": 16,
@@ -141,7 +141,7 @@
     "Name": "Expedition 2022 Goggles",
     "Description": "Solstix Expedition 2022 Goggles provide clear vision and optimal protection on the slopes. With an anti-fog lens, UV protection, and a comfortable foam lining, these goggles ensure a great fit and unrestricted vision even in challenging conditions. The matte black frame gives them a sleek and modern look.",
     "Price": 89.0,
-    "Gender": "Unisex"
+    "Gender": "Female"
   },
   {
     "Id": 17,
@@ -168,7 +168,7 @@
     "Name": "EcoTrail Running Shoes",
     "Description": "Experience the great outdoors while reducing your carbon footprint with the Green Equipment EcoTrail Running Shoes. Made from recycled materials, these shoes offer a lightweight, breathable, and flexible design in an earthy green color. With their durable Vibram outsole and cushioned midsole, they provide optimal comfort and grip on any trail.",
     "Price": 119.99,
-    "Gender": "Unisex"
+    "Gender": "Female"
   },
   {
     "Id": 20,
@@ -186,7 +186,7 @@
     "Name": "Trailblazer Black Hiking Shoes",
     "Description": "The Legend Trailblazer is a versatile hiking shoe designed to provide unparalleled durability and comfort on any adventure. With its black color, these shoes offer a sleek and minimalist style. The shoes feature a waterproof GORE-TEX lining, Vibram rubber outsole for enhanced traction, and a reinforced toe cap for added protection. Conquer any trail with confidence in the Legend Trailblazer Black Hiking Shoes.",
     "Price": 129.99,
-    "Gender": "Unisex"
+    "Gender": "Male"
   },
   {
     "Id": 22,
@@ -249,7 +249,7 @@
     "Name": "Alpine Peak Down Jacket",
     "Description": "The Solstix Alpine Peak Down Jacket is crafted for extreme cold conditions. With its bold red color and sleek design, this jacket combines style with functionality. Made with high-quality goose down insulation, the Alpine Peak Jacket provides exceptional warmth and comfort. The jacket features a removable hood, adjustable cuffs, and multiple zippered pockets for storage. Conquer the harshest weather with the Solstix Alpine Peak Down Jacket.",
     "Price": 249.99,
-    "Gender": "Unisex"
+    "Gender": "Male"
   },
   {
     "Id": 29,
@@ -294,7 +294,7 @@
     "Name": "Venture Grey Trail Shoes",
     "Description": "Hit the trails in style and comfort with the Venture Grey Trail Shoes by WildRunner. Constructed with breathable mesh and a rugged outsole, these shoes provide excellent traction and long-lasting durability. The versatile grey color makes them suitable for any adventure.",
     "Price": 79.99,
-    "Gender": "Unisex"
+    "Gender": "Female"
   },
   {
     "Id": 34,
@@ -330,7 +330,7 @@
     "Name": "Stormbreaker Waterproof Jacket",
     "Description": "Take on any weather with the Stormbreaker Waterproof Jacket by Zephyr. This jacket offers superior protection with its fully waterproof and windproof design. The bold red color, coupled with the Zephyr logo, adds a stylish touch to your outdoor look. Stay dry and comfortable during your adventures.",
     "Price": 139.99,
-    "Gender": "Unisex"
+    "Gender": "Female"
   },
   {
     "Id": 38,
@@ -357,7 +357,7 @@
     "Name": "EcoTrek Trail Running Shoes",
     "Description": "Hit the trails with the EcoTrek Trail Running Shoes by Green Equipment. Designed with eco-friendly materials, these shoes feature a comfortable fit, responsive cushioning, and a durable outsole for optimal grip on rugged terrains. The forest green color is inspired by nature and adds a refreshing touch to your outdoor look.",
     "Price": 99.99,
-    "Gender": "Unisex"
+    "Gender": "Male"
   },
   {
     "Id": 41,
@@ -366,7 +366,7 @@
     "Name": "Trekker Clear Hiking Shoes",
     "Description": "The Trekker Clear Hiking Shoes from WildRunner are designed for the adventurous hiker who seeks both comfort and durability. The transparent shoes feature a waterproof and breathable upper fabric, a rugged carbon-infused sole for excellent traction, and a shock-absorbing midsole for enhanced comfort on long hikes.",
     "Price": 84.99,
-    "Gender": "Unisex"
+    "Gender": "Female"
   },
   {
     "Id": 42,
@@ -411,7 +411,7 @@
     "Name": "Zenith Cycling Jersey",
     "Description": "Get ready to hit the road with the Zenith Cycling Jersey by B&R. This high-performance jersey is made from moisture-wicking fabric to keep you cool and dry during intense rides. It features a full-length zipper, three rear pockets for storage, and reflective accents for increased visibility in low-light conditions. Available in a vibrant red color.",
     "Price": 64.99,
-    "Gender": "Unisex"
+    "Gender": "Male"
   },
   {
     "Id": 47,
@@ -438,7 +438,7 @@
     "Name": "Arctic Shield Insulated Jacket",
     "Description": "Stay warm and stylish in the Arctic Shield Insulated Jacket by Daybird. This jacket features a water-resistant outer shell, insulated fill for exceptional warmth, and a detachable hood for added versatility. The sleek pink color is perfect for any outdoor occasion.",
     "Price": 169.99,
-    "Gender": "Unisex"
+    "Gender": "Female"
   },
   {
     "Id": 50,
@@ -492,7 +492,7 @@
     "Name": "Vigor 2.0 Insulated Jacket",
     "Description": "Stay warm and stylish on the slopes with the Vigor 2.0 Insulated Jacket in vibrant red. This waterproof and breathable jacket is made with a 2-layer technical shell and features a detachable hood, adjustable cuffs, and multiple pockets for storage. With its modern design and ergonomic fit, it's the perfect outer layer for your winter adventures.",
     "Price": 189.99,
-    "Gender": "Unisex"
+    "Gender": "Male"
   },
   {
     "Id": 56,
@@ -510,7 +510,7 @@
     "Name": "Ascend XT Trail Running Shoes",
     "Description": "Take on any trail with confidence in the Ascend XT Trail Running Shoes in charcoal gray. These lightweight yet rugged shoes offer excellent grip and support, thanks to their durable rubber outsole and advanced cushioning technology. The breathable mesh upper keeps your feet cool when the adventure heats up. It's time to push your limits and conquer the great outdoors.",
     "Price": 109.99,
-    "Gender": "Unisex"
+    "Gender": "Female"
   },
   {
     "Id": 58,
@@ -537,7 +537,7 @@
     "Name": "SummitRider Snowboard Boots",
     "Description": "Conquer the mountains in style with the SummitRider Snowboard Boots in matte black. These high-performance boots combine comfort, durability, and response to enhance your riding experience. Featuring a heat-moldable liner, dual-zone lacing system, and impact-resistant outsole, they provide a precise and snug fit, ensuring maximum control on any terrain. Get ready to take on the slopes like a pro!",
     "Price": 249.0,
-    "Gender": "Unisex"
+    "Gender": "Female"
   },
   {
     "Id": 61,
@@ -546,7 +546,7 @@
     "Name": "Trailblaze Steel-Blue Hiking Shoes",
     "Description": "Explore the great outdoors with the Trailblaze Steel-Blue Hiking Shoes by WildRunner. These rugged and durable shoes feature a steel-blue color, a waterproof membrane, and a high-traction rubber outsole for superior grip on any terrain. The breathable upper keeps your feet cool and comfortable, while the reinforced toe cap adds extra protection. Perfect for hiking, camping, and other outdoor adventures.",
     "Price": 129.99,
-    "Gender": "Unisex"
+    "Gender": "Female"
   },
   {
     "Id": 62,
@@ -636,7 +636,7 @@
     "Name": "Explorer Frost Boots",
     "Description": "The Explorer Frost Boots by Daybird are the perfect companion for cold-weather adventures. These premium boots are designed with a waterproof and insulated shell, keeping your feet warm and protected in icy conditions. The sleek black design with blue accents adds a touch of style to your outdoor gear.",
     "Price": 149.99,
-    "Gender": "Unisex"
+    "Gender": "Male"
   },
   {
     "Id": 72,
@@ -672,7 +672,7 @@
     "Name": "TrailTracker Hiking Shoes",
     "Description": "The TrailTracker Hiking Shoes by AirStrider are built to handle any terrain. These lightweight and breathable shoes feature a rugged rubber sole for excellent traction and stability. The cool gray color with green accents adds a touch of style to your hiking ensemble.",
     "Price": 89.99,
-    "Gender": "Unisex"
+    "Gender": "Female"
   },
   {
     "Id": 76,
@@ -708,7 +708,7 @@
     "Name": "Everest Insulated Jacket",
     "Description": "Conquer the cold with the Everest Insulated Jacket by Legend. This jacket combines warmth and style with its insulated design and sleek grey color. The water-resistant shell will keep you dry during unexpected showers while the cozy fleece lining adds extra comfort.",
     "Price": 179.99,
-    "Gender": "Unisex"
+    "Gender": "Male"
   },
   {
     "Id": 80,
@@ -726,7 +726,7 @@
     "Name": "Trail Breeze Hiking Shoes",
     "Description": "Experience the ultimate comfort and stability with the Trail Breeze hiking shoes by AirStrider. These lightweight shoes feature a breathable mesh upper in vivid blue, providing excellent airflow on hot summer hikes. The durable rubber outsole offers exceptional grip, ensuring you stay steady on any terrain.",
     "Price": 109.99,
-    "Gender": "Unisex"
+    "Gender": "Male"
   },
   {
     "Id": 82,
@@ -798,7 +798,7 @@
     "Name": "Summit Pro Down Jacket",
     "Description": "Defy the coldest temperatures with the Legend Summit Pro down jacket. This high-performance jacket is filled with premium down insulation for exceptional warmth. The sleek design in deep navy blue is complemented by contrasting silver zippers and emblems. Equipped with weather-resistant fabric and a removable hood, this jacket is your ultimate companion for extreme winter adventures.",
     "Price": 239.99,
-    "Gender": "Unisex"
+    "Gender": "Male"
   },
   {
     "Id": 90,
@@ -816,7 +816,7 @@
     "Name": "Trailblazer Trail Running Shoes",
     "Description": "Conquer any terrain in the Trailblazer Trail Running Shoes by WildRunner. These lightweight shoes come in vibrant blue and feature a rugged outsole for excellent traction, a breathable mesh upper for maximum comfort, and quick-drying materials to keep you dry on your adventures.",
     "Price": 89.99,
-    "Gender": "Unisex"
+    "Gender": "Female"
   },
   {
     "Id": 92,
@@ -879,7 +879,7 @@
     "Name": "Element Outdoor Jacket",
     "Description": "Gear up for any adventure with the Legend Element Outdoor Jacket. Available in charcoal gray, this jacket offers ultimate protection with its waterproof and windproof shell. The breathable fabric and adjustable cuffs ensure comfort, allowing you to explore in any weather condition.",
     "Price": 179.99,
-    "Gender": "Unisex"
+    "Gender": "Male"
   },
   {
     "Id": 99,
@@ -906,6 +906,6 @@
     "Name": "Trek Xtreme Hiking Shoes",
     "Description": "The Trek Xtreme hiking shoes by Raptor Elite are built to endure any trail. With their durable leather upper and rugged rubber sole, they offer excellent traction and protection. These shoes come in a timeless brown color that adds a touch of style to your outdoor adventures.",
     "Price": 135.99,
-    "Gender": "Unisex"
+    "Gender": "Female"
   }
 ]
